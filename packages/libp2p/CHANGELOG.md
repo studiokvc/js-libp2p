@@ -110,6 +110,13 @@
     * @libp2p/tcp bumped from ^9.0.14 to ^9.0.15
     * @libp2p/websockets bumped from ^8.0.14 to ^8.0.15
 
+## [3.5.4](https://github.com/libp2p/js-libp2p/compare/libp2p-v3.5.3...libp2p-v3.5.4) (2026-12-02)
+
+
+### Bug Fixes
+
+* do not throw on non-network addresses in address manager ([#3726](https://github.com/libp2p/js-libp2p/issues/3726)) ([849f0a5](https://github.com/libp2p/js-libp2p/commit/849f0a5eb6a3f2562f609a747c1a1724176c3155))
+
 ## [3.5.3](https://github.com/libp2p/js-libp2p/compare/libp2p-v3.5.2...libp2p-v3.5.3) (2026-11-29)
 
 
